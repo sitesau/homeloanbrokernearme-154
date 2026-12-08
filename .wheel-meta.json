@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1140,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernearme-154",
+  "project": "home-loan-brokers-australia-7ae6ff4fe4b681c746a51c0ef7c9f0a359d",
+  "parent_t1_ref": "homeloanbrokernearme-012",
+  "node_role": "buffer",
+  "money_target": "homeloanbrokernearme.com.au",
+  "primary_kw": "home loan brokers australia",
+  "intended_url": "https://sitesau.github.io/homeloanbrokernearme-154/",
+  "tier": "T2",
+  "writeback_nonce": "12e9d73a7cc56b18",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/home-loan-brokers-australia/",
+      "anchor": "Home Loan Brokers Australia: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
